@@ -23,3 +23,7 @@ third-party packages and produces a byte-identical output every run.
 ## License
 
 MIT — see `LICENSE`.
+
+![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d.svg) ![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Siriusbounty/fridge-batch14-20261213/rank.svg) ![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Siriusbounty/fridge-batch14-20261213/reward.svg)
+
+Entry for [make.fun bounty](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d).
